@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Salah Abdelhamid | Data Analyst</title>
+    <!-- Modern Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="1767434721347.png">
+    <link rel="stylesheet" href="style.css?v=3.0">
+    <link rel="stylesheet" href="chatbot.css?v=3.0">
+
+    <!-- SEO & Social Media Previews -->
+    <meta name="description"
+        content="Portfolio of Mohamed Salah Abdelhamid - Data Analyst & AI Specialist. Expertise in Power BI, SQL, Python, and Agentic AI.">
+    <meta property="og:title" content="Mohamed Salah | Data Analyst Portfolio">
+    <meta property="og:description" content="Explore interactive dashboards, ETL pipelines, and AI solutions.">
+    <meta property="og:image" content="https://mohamedsalahabdelhamid.github.io/my-portfolio-main/1767434721347.png">
+    <meta property="og:url" content="https://mohamedsalahabdelhamid.github.io/my-portfolio-main/">
+</head>
+
+<body class="dir-ltr">
+    <!-- Background Elements -->
+    <canvas id="data-flow-canvas"></canvas>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- Loader (optional but adds a premium touch) -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">M.Salah <span class="accent-text">Portfolio</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#about" data-en="About" data-ar="عني">About</a></li>
+                <li><a href="#experience" data-en="Experience" data-ar="الخبرات">Experience</a></li>
+                <li><a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a></li>
+                <li><a href="#services" data-en="Services" data-ar="الخدمات">Services</a></li>
+                <li><a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a></li>
+                <li><a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a></li>
+            </ul>
+
+            <div class="controls-container">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="control-btn" aria-label="Toggle ThemeMode">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <!-- Language Toggle -->
+                <button id="lang-toggle" class="control-btn lang-btn">AR</button>
+
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2 class="greeting" data-en="Hello, I'm" data-ar="أهلاً بك، أنا">Hello, I'm</h2>
+            <h1 class="name" data-en="Mohamed Salah<br>Abdelhamid" data-ar="محمد صلاح<br>عبد الحميد">Mohamed
+                Salah<br>Abdelhamid</h1>
+            <h3 class="title">
+                <span data-en="Data Analyst" data-ar="محلل بيانات">Data Analyst</span>
+                <span class="typed-cursor">|</span>
+            </h3>
+            <p class="hero-desc"
+                data-en="Results-driven Data Analyst with 3+ years of cross-industry experience delivering end-to-end business intelligence solutions, ETL pipelines, and KPI optimization frameworks that drive measurable executive decision-making."
+                data-ar="محلل بيانات أركز على تحقيق النتائج، بخبرة تزيد عن 3 سنوات في قطاعات متعددة. أطور حلول متكاملة لذكاء الأعمال، وأنظمة معالجة البيانات (ETL)، وأطر عمل لتحسين مؤشرات الأداء (KPIs) لدعم اتخاذ القرارات الإدارية بدقة.">
+                Results-driven Data Analyst with 3+ years of cross-industry experience delivering end-to-end business
+                intelligence solutions, ETL pipelines, and KPI optimization frameworks that drive measurable executive
+                decision-making.</p>
+
+            <!-- Hero Stats: Individual HUD Cards -->
+            <div class="hero-stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number" id="stat-years" data-target="3" data-suffix="+">0</span>
+                    <span class="stat-label" data-en="Years Exp." data-ar="سنوات خبرة">Years Exp.</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="stat-reports" data-target="40" data-suffix="%">0</span>
+                    <span class="stat-label" data-en="Faster Reports" data-ar="تقارير أسرع">Faster Reports</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="stat-hours" data-target="10" data-suffix="+">0</span>
+                    <span class="stat-label" data-en="Hrs/Week Saved" data-ar="ساعة/أسبوع موفّرة">Hrs/Week Saved</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" id="stat-projects" data-target="5" data-suffix="+">0</span>
+                    <span class="stat-label" data-en="Projects" data-ar="مشروع">Projects</span>
+                </div>
+            </div>
+
+            <!-- Action Area: Grouped for better proximity -->
+            <div class="hero-action-area">
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary"><i class="fas fa-project-diagram"></i> <span
+                            data-en="View My Projects" data-ar="تصفح أعمالي">View My Projects</span></a>
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-envelope"></i> <span
+                            data-en="Contact Me" data-ar="تواصل معي">Contact Me</span></a>
+                    <button type="button" class="btn btn-cv" id="cv-modal-btn"><i class="fas fa-file-pdf"></i> <span
+                            data-en="View Resume" data-ar="عرض السيرة الذاتية">View Resume</span></button>
+                    <!-- Actual Download link hidden or for bots -->
+                    <a href="Mohamed_Salah_Resume.pdf" download style="display:none;" id="actual-cv-download"></a>
+                </div>
+                <div class="social-links-hero">
+                    <a href="https://linkedin.com/in/mohamedsalah-abdelhamid" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i
+                            class="fab fa-linkedin"></i></a>
+                    <a href="mailto:mohamedsalahacc5050@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-wrapper">
+                <img src="1767434721347.png" alt="Mohamed Salah" class="profile-img">
+            </div>
+            <!-- Badges -->
+            <div class="floating-badge badge-1"><i class="fab fa-python"></i> Python</div>
+            <div class="floating-badge badge-2"><i class="fas fa-database"></i> SQL</div>
+            <div class="floating-badge badge-3"><i class="fas fa-chart-bar"></i> Power BI</div>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding reveal" id="about">
+
+        <div class="section-container">
+            <div class="section-header">
+                <h2><span data-en="Professional" data-ar="الملخص">Professional</span> <span class="highlight"
+                        data-en="Summary" data-ar="المهني">Summary</span></h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-en=" Proven Data Analyst proficient in Power BI, Tableau, Python (Pandas, NumPy), and SQL. Strong accounting and financial reporting background bridges raw data with business intelligence strategy, enabling faster, more confident decisions."
+                        data-ar="محلل بيانات محترف، بمهارات متقدمة في Power BI و Tableau و Python و SQL. أمتلك خلفية قوية في المحاسبة والتقارير المالية، مما يتيح لي ربط البيانات الخام باستراتيجيات ذكاء الأعمال لاتخاذ قرارات أسرع وأكثر دقة.">
+                        Proven Data Analyst proficient in Power BI, Tableau, Python (Pandas, NumPy), and SQL.
+                        Strong accounting and financial reporting background bridges raw data with business intelligence
+                        strategy, enabling faster, more confident decisions.
+                    </p>
+                    <p data-en="Proven track record of reducing reporting preparation time by 40%, saving 10+ hours of manual processing per week, and improving forecasting accuracy by 20%. Experienced in leading analytical teams, collaborating with cross-functional stakeholders, and translating complex datasets into strategic recommendations."
+                        data-ar="أمتلك سجلاً حافلاً في تقليل وقت إعداد التقارير بنسبة 40%، وتوفير أكثر من 10 ساعات عمل أسبوعياً من المعالجة اليدوية، مع تحسين دقة التنبؤ المالي بنسبة 20%. لدي خبرة واسعة في العمل مع مختلف الأقسام وترجمة البيانات المعقدة إلى توصيات استراتيجية قابلة للتنفيذ.">
+                        Proven track record of reducing reporting preparation time by 40%, saving 10+ hours of manual
+                        processing per week, and improving forecasting accuracy by 20%. Experienced in leading
+                        analytical teams, collaborating with cross-functional stakeholders, and translating complex
+                        datasets into strategic recommendations.</p>
+
+                    <div class="contact-info-grid">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4 data-en="Location" data-ar="الموقع">Location</h4>
+                                <span><span data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</span></span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4 data-en="Education" data-ar="المؤهل">Education</h4>
+                                <span><span data-en="B.Com Accounting" data-ar="بكالوريوس تجارة - محاسبة">B.Com
+                                        Accounting</span></span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <h4 data-en="Languages" data-ar="اللغات">Languages</h4>
+                                <span><span data-en="Arabic, English" data-ar="العربية، الإنجليزية">Arabic,
+                                        English</span></span>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-briefcase"></i>
+                            <div>
+                                <h4 data-en="Current Role" data-ar="المسمى الحالي">Current Role</h4>
+                                <span><span data-en="Data Analyst & AI Specialist"
+                                        data-ar="محلل ومطور بيانات وذكاء اصطناعي">Data Analyst & AI Specialist</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section class="experience section-padding bg-alt reveal" id="experience">
+        <!-- Floating Particles Background -->
+        <div class="particles-container">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2><span data-en="Professional" data-ar="الخبرات">Professional</span> <span class="highlight"
+                        data-en="Experience" data-ar="المهنية">Experience</span></h2>
+                <div class="header-line center"></div>
+                <p data-en="My career journey and professional milestones" data-ar="رحلتي المهنية وإنجازاتي العملية">My
+                    career journey and professional milestones</p>
+            </div>
+
+            <div class="experience-grid" id="experience-container">
+                <!-- Experience cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Certifications Section -->
+    <section class="section-padding bg-alt reveal" id="certifications">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2><span data-en="My Courses" data-ar="شهاداتي">My Courses</span> <span class="highlight"
+                        data-en="&Certifications" data-ar="الاحترافية">&Certifications</span></h2>
+                <div class="header-line center"></div>
+                <p data-en="Verified credentials from world-class institutions"
+                    data-ar="شهادات موثّقة من أبرز المؤسسات العالمية">Verified credentials from world-class institutions
+                </p>
+            </div>
+
+            <div class="certs-grid" id="certs-container">
+                <!-- Certifications injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot Component Area -->
+    <div id="chatbot-container"></div>
+
+    <!-- Skills Section -->
+    <section class="skills section-padding reveal" id="skills">
+        <!-- Parallax Blobs Background -->
+        <div class="blobs-container">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2><span data-en="Technical" data-ar="المهارات">Technical</span> <span class="highlight"
+                        data-en="Skills" data-ar="التقنية">Skills</span></h2>
+                <div class="header-line center"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fas fa-chart-pie"></i></div>
+                    <h3 data-en="BI & Visualization" data-ar="أنظمة ذكاء الأعمال">BI & Visualization</h3>
+                    <div class="skill-tags">
+                        <div class="skill-progress-item">
+                            <span>Power BI (Advanced)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Tableau</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Microsoft Excel</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3 data-en="Data Engineering" data-ar="هندسة البيانات">Data Engineering</h3>
+                    <div class="skill-tags">
+                        <div class="skill-progress-item">
+                            <span>SQL (Complex Queries)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>ETL Pipelines</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Data Cleaning</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3 data-en="Programming" data-ar="البرمجة">Programming</h3>
+                    <div class="skill-tags">
+                        <div class="skill-progress-item">
+                            <span>Python (Pandas/NumPy)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 88%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Data Visualization</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 92%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Web Tech (JS/HTML/CSS)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                    <h3 data-en="Analytics & AI" data-ar="الذكاء الاصطناعي والتحليلات">Analytics & AI</h3>
+                    <div class="skill-tags">
+                        <div class="skill-progress-item">
+                            <span>Predictive Analytics</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Machine Learning</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Agentic AI</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>IBM SPSS</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-card reveal">
+                    <div class="skill-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+                    <h3 data-en="Financial Analysis" data-ar="التحليل المالي">Financial Analysis</h3>
+                    <div class="skill-tags">
+                        <div class="skill-progress-item">
+                            <span>Financial Modeling (Advanced)</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Budgeting & Forecasting</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>IFRS Compliance & Reporting</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-progress-item">
+                            <span>Risk Assessment & Ratio Analysis</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="--target-width: 88%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-padding bg-alt reveal" id="projects">
+        <!-- Dynamic Mesh Background -->
+        <div class="mesh-container">
+            <div class="mesh-grid"></div>
+        </div>
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2><span data-en="Featured" data-ar="أبرز">Featured</span> <span class="highlight" data-en="Projects"
+                        data-ar="المشاريع">Projects</span></h2>
+                <div class="header-line center"></div>
+                <p data-en="Explore my recent work showcasing data visualization, EDA, and statistical analysis"
+                    data-ar="اكتشف تفاصيل أعمالي في مجال تحليلات وتصوير البيانات">Explore my recent work showcasing data
+                    visualization, EDA, and statistical analysis</p>
+            </div>
+
+            <!-- Project Filter Buttons -->
+            <div class="project-filters" id="project-filters">
+                <button class="filter-btn active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+                <button class="filter-btn" data-filter="Data Visualization & Dashboard" data-en="Dashboards"
+                    data-ar="لوحات">Dashboards</button>
+                <button class="filter-btn" data-filter="Data Analysis" data-en="Analysis"
+                    data-ar="تحليل">Analysis</button>
+                <button class="filter-btn" data-filter="Exploratory Data Analysis" data-en="EDA"
+                    data-ar="EDA">EDA</button>
+                <button class="filter-btn" data-filter="Reporting Automation" data-en="Automation"
+                    data-ar="أتمتة">Automation</button>
+            </div>
+
+            <div class="projects-grid" id="projects-container">
+                <!-- Projects injected by JS -->
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section-padding reveal" id="services">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2><span data-en="My" data-ar="خدماتي">My</span> <span class="highlight" data-en="Services"
+                        data-ar="الاحترافية">Services</span></h2>
+                <div class="header-line center"></div>
+                <p data-en="Professional data and AI solutions tailored to your business needs"
+                    data-ar="حلول بيانات وذكاء اصطناعي احترافية مصممة خصيصاً لاحتياجات عملك">Professional data and AI
+                    solutions tailored to your business needs</p>
+            </div>
+
+            <!-- Services Filter Buttons -->
+            <div class="project-filters" id="services-filters" style="margin-bottom: 2.5rem;">
+                <button class="filter-btn active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+                <button class="filter-btn" data-filter="Data Analytics & AI" data-en="Data & AI"
+                    data-ar="البيانات والذكاء">Data & AI</button>
+                <button class="filter-btn" data-filter="Accounting & ERP Systems" data-en="Accounting"
+                    data-ar="المحاسبة">Accounting</button>
+            </div>
+
+            <div class="services-grid" id="services-container">
+                <!-- Services injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding reveal" id="testimonials">
+        <div class="section-container">
+            <div class="section-header text-center">
+                <h2><span data-en="What Clients" data-ar="ماذا يقول">What Clients</span> <span class="highlight"
+                        data-en="Say" data-ar="العملاء">Say</span></h2>
+                <div class="header-line center"></div>
+                <p data-en="Real feedback from people I've worked with" data-ar="آراء حقيقية من أشخاص عملت معهم">Real
+                    feedback from people I've worked with</p>
+            </div>
+
+            <div class="testimonials-grid" id="testimonials-grid">
+                <!-- Testimonials injected by JS -->
+            </div>
+
+            <!-- Feedback Submission Form -->
+            <div class="feedback-form-container mt-5 reveal">
+                <div class="feedback-form-card glass-card">
+                    <h3 class="text-center mb-4"><span data-en="Leave Your" data-ar="أضف">Leave Your</span> <span
+                            class="highlight" data-en="Feedback" data-ar="رأيك">Feedback</span></h3>
+                    <form id="feedbackForm" class="feedback-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="fb-name" data-en="Name" data-ar="الاسم">Name</label>
+                                <input type="text" id="fb-name" required placeholder="Your Name / اسمك">
+                            </div>
+                            <div class="form-group">
+                                <label for="fb-role" data-en="Job Title / Role" data-ar="المسمى الوظيفي">Job Title /
+                                    Role</label>
+                                <input type="text" id="fb-role" placeholder="CEO, Manager, etc. / مدير، صاحب عمل...">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="fb-content" data-en="Your Experience" data-ar="رأيك في الخدمة">Your
+                                Experience</label>
+                            <textarea id="fb-content" required rows="4"
+                                placeholder="How was your experience? / كيف كانت تجربتك؟"></textarea>
+                        </div>
+                        <div class="form-check-group">
+                            <label><span data-en="Would you recommend me?" data-ar="هل توصي بالتعامل معي؟">Would you
+                                    recommend me?</span></label>
+                            <div class="recommend-options">
+                                <label><input type="radio" name="recommend" value="yes" checked> <span data-en="Yes"
+                                        data-ar="نعم">Yes</span></label>
+                                <label><input type="radio" name="recommend" value="no"> <span data-en="No"
+                                        data-ar="لا">No</span></label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-paper-plane"></i> <span data-en="Submit Review"
+                                data-ar="إرسال التقييم">Submit Review</span>
+                        </button>
+                    </form>
+                    <div id="feedback-success" class="hidden text-center mt-3" style="color: var(--accent-color);">
+                        <i class="fas fa-check-circle"></i> <span
+                            data-en="Thank you! Your feedback has been sent for review."
+                            data-ar="شكراً لك! تم إرسال رأيك للمراجعة.">Thank you! Your feedback has been sent for
+                            review.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding reveal" id="contact">
+        <!-- Neural Connection Dots -->
+        <div class="neural-container">
+            <div class="neural-dot dot-1"></div>
+            <div class="neural-dot dot-2"></div>
+            <div class="neural-dot dot-3"></div>
+            <div class="neural-dot dot-4"></div>
+            <div class="neural-dot dot-5"></div>
+        </div>
+        <div class="section-container">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <h2><span data-en="Let's Work" data-ar="لنعمل">Let's Work</span> <span class="highlight"
+                            data-en="Together" data-ar="معاً">Together</span></h2>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4 data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+                                <a href="mailto:mohamedsalahacc5050@gmail.com">mohamedsalahacc5050@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h4 data-en="Phone" data-ar="رقم الجوال مباشر">Phone</h4>
+                                <a href="tel:+201022071692" style="unicode-bidi: plaintext;">+20 102 207 1692</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box" style="color: #25D366; background: rgba(37, 211, 102, 0.1);"><i
+                                    class="fab fa-whatsapp"></i></div>
+                            <div>
+                                <h4 data-en="WhatsApp" data-ar="واتساب">WhatsApp</h4>
+                                <a href="https://wa.me/201148295790" target="_blank" rel="noopener noreferrer"
+                                    style="unicode-bidi: plaintext;">+20 114 829 5790</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="fab fa-linkedin"></i></div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/mohamedsalah-abdelhamid"
+                                    target="_blank" rel="noopener noreferrer">mohamedsalah-abdelhamid</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-visual">
+                    <div class="pulse-ring"></div>
+                    <div
+                        style="display: flex; gap: 15px; flex-direction: column; width: 100%; max-width: 300px; z-index: 2;">
+                        <a href="mailto:mohamedsalahacc5050@gmail.com" class="big-contact-btn"
+                            style="justify-content: center;">
+                            <span data-en="Email Me" data-ar="راسلني إيميل">Email Me</span> <i
+                                class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://wa.me/201148295790" target="_blank" rel="noopener noreferrer" class="big-contact-btn"
+                            style="background: #25D366; justify-content: center;">
+                            <span data-en="WhatsApp Me" data-ar="راسلني واتساب">WhatsApp Me</span> <i
+                                class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">M.Salah <span>Portfolio</span></div>
+            <div class="footer-social">
+                <a href="https://linkedin.com/in/mohamedsalah-abdelhamid" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="mailto:mohamedsalahacc5050@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; <span id="currentYear"></span> Mohamed Salah Abdelhamid. <span
+                    data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <!-- Project / CV Detail Modal (Glassmorphism) -->
+    <div id="unifiedModal" class="modal unified-modal">
+        <div class="modal-content glass-modal">
+            <span class="close-modal"><i class="fas fa-times"></i></span>
+            <div class="modal-body">
+                <!-- Dynamic Content Injected Here via JS -->
+                <div id="modal-dynamic-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <!-- EmailJS for real form submissions -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="config.js?v=3.0"></script>
+    <script src="script.js?v=3.1"></script>
+    <script src="chatbot.js?v=3.1"></script>
+</body>
+</html>
